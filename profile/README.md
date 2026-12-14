@@ -12,11 +12,15 @@ STAUSSTECH ist ein Softwareunternehmen für Individualsoftware, Prozessautomatis
 
 ### MesaSnap
 
+<a href="https://mesasnap.de"><img src="assets/mesasnap-logo.png" alt="MesaSnap Logo" height="60"></a>
+
 MesaSnap ist ein browserbasiertes QR-Bestellsystem und eine digitale Speisekarte für die Gastronomie. Gäste bestellen und bezahlen per QR-Code am Tisch, ohne App und ohne neue Kasse.
 
 - Website: https://mesasnap.de
 
 ### KORAX Analytics
+
+<a href="https://koraxanalytics.com"><img src="assets/korax-analytics-logo.png" alt="KORAX Analytics Logo" height="60"></a>
 
 KORAX Analytics ist eine kostenlose Portfolio-Risikoanalyse für Privatanleger in Deutschland/DACH.
 
